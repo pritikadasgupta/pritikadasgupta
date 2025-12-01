@@ -1,4 +1,4 @@
-# 🙋🏽‍♀️ Hey!!! I'm Rose/Golapri (Pritika) Dasgupta, PhD MPH MHI MS
+# 🙋🏽‍♀️ Hey!!! I'm Golapri Rose Ila Dasgupta (formerly Pritika Dasgupta), PhD MPH MHI MS
 
 I feel like I am many things, such as: Writer, Visualizer, Health and Disability Advocate, Trans Advocate, Ethical AI User (not a proponent of generative AI with murky, capitalist data sources, but I have a lot of thoughts about AI use in general), Poet, Artist, Data Scientist, Multi-Faceted Creator, Polymath, and Scientist. 
 
