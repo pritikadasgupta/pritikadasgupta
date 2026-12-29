@@ -8,9 +8,21 @@ I am also a proud queer and neurodivergent Bengali/Indian-American person (my pr
 
 ... and I really try to bring a unique perspective to my work in healthcare analytics, biomedical informatics, and public health research.
 
+## 🌱 What I'm Working On Now
+
+- [An interactive map of queer South Asian history around the UK](https://github.com/pritikadasgupta/queer-south-asian-history-map), built in R with leaflet and Quarto. Every entry names its sources, and each place is shown only as exactly as it should be.
+- [The R scripts behind my Substack figures](https://github.com/pritikadasgupta/substack-visualizations).
+- [Rose patterns of planetary conjunctions](https://pritikadasgupta.github.io/Rose_of_Bodies/), drawn in R and Quarto.
+- [Advent of Code](https://github.com/pritikadasgupta/adventofcode) in R and Python. I finished all of 2025.
+- [biomed-commons](https://github.com/pritikadasgupta/biomed-commons), a small set of data cleaning utilities for biomedical data. It is early.
+
 ## 🧬 Professional Experience
 
-Most recently, I worked as a Data Scientist and Biostatistician at Magee Women's Research Institute (University of Pittsburgh). I assisted in statistical analysis and machine learning models for predictive analytics in reproductive healthcare while establishing scalable data pipelines for clinical research.
+I'm a Data Scientist III at the University of Pittsburgh School of Medicine, in the Department of Anesthesiology and Perioperative Medicine. I lead the statistics for investigator-initiated perioperative research. That covers study design, power and sample size, statistical analysis plans, NIH grant submissions and manuscripts.
+
+Before that, I was a Senior Data Scientist at UPMC Insurance Services Division, where I led analytics and predictive modeling for Medicare risk adjustment.
+
+Earlier, I worked as a Data Scientist and Biostatistician at Magee Women's Research Institute (University of Pittsburgh). I assisted in statistical analysis and machine learning models for predictive analytics in reproductive healthcare while establishing scalable data pipelines for clinical research.
 
 Previously, I served as a Clinical Data Scientist at Northwell Health, leading cross-functional collaborations between clinical staff and IS teams to translate complex healthcare data requirements into actionable analytics solutions. I also worked as a Data Scientist at the University of Pittsburgh's Epidemiology Data Center. I collaborated on clinical trials to optimize data collection workflows, improving trial efficiency and data accuracy.
 
