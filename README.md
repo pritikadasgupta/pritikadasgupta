@@ -11,6 +11,8 @@ I am also a proud queer and neurodivergent Bengali/Indian-American person (my pr
 ## 🌱 What I'm Working On Now
 
 - [An interactive map of queer South Asian history around the UK](https://github.com/pritikadasgupta/queer-south-asian-history-map), built in R with leaflet and Quarto. Every entry names its sources, and each place is shown only as exactly as it should be.
+- [Safety and efficacy tables for a public clinical trial](https://pritikadasgupta.github.io/cdisc-pilot-trial-report/), rebuilt in R from the CDISC pilot data. Every number is tested against the published study report.
+- [sapkit](https://github.com/pritikadasgupta/sapkit), my R package that turns a Statistical Analysis Plan into a file you can check, render and compare.
 - [The R scripts behind my Substack figures](https://github.com/pritikadasgupta/substack-visualizations).
 - [Rose patterns of planetary conjunctions](https://pritikadasgupta.github.io/Rose_of_Bodies/), drawn in R and Quarto.
 - [Advent of Code](https://github.com/pritikadasgupta/adventofcode) in R and Python. I finished all of 2025.
